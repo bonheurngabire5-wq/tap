@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Result Management</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+
+    <div class="container">
+        <h2>Student Result Management System</h2>
+
+        <!-- Input Section -->
+        <div class="form-container">
+            <input type="text" id="studentName" placeholder="Student Name">
+            <input type="text" id="courseName1" placeholder="Course 1">
+            <input type="number" id="studentMarks1" placeholder="Marks 1">
+            <input type="text" id="courseName2" placeholder="Course 2">
+            <input type="number" id="studentMarks2" placeholder="Marks 2">
+            <button onclick="addStudent()">Add Result</button>
+        </div>
+
+        <!-- Display Section -->
+        <table id="resultTable">
+            <thead>
+                <tr>
+                    <th>Name</th>
+                    <th>Average</th>
+                    <th>Grade</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+            <tbody id="tableBody">
+                <!-- Data will be injected here by JavaScript -->
+            </tbody>
+        </table>
+    </div>
+
+    <script src="./index.js"></script>
+</body>
+</html>
